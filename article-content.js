@@ -24,6 +24,7 @@ window.thesisSections = [
                            "heading":  "",
                            "paragraphs":  [
                                               "Foremost glory be to Allah the most High and may the peace and blessings of Allah be upon the Last Prophet of Allah. I would like to express my profound gratitude to the founder of I.O.U Dr. Bilaal Philips (Abu Ameenah) .may Allah reward him with goodness also my sincere gratitude goes to all lecturers who benefited me through out the course of my study and also a special thank to my supervisor (Dr Muhammad Hassan Salama for taking his time to guide me and his immense support of this thesis . His guide help me at all times of research and writing of this thesis. May Allah reward him with goodness.",
+                                              "MY appreciation also goes to MRs Hussainat Abdulazeez Ajibola (Umu Harith ) For Unquantifiable effort and support may Allah reward her and keep her feet upon goodness.",
                                               "Last but not the least I would like to thank my wife Mrs Barakat Yusuf for her immense support, patience and encouragement through out my course of study."
                                           ]
                        }
@@ -444,8 +445,6 @@ window.thesisSections = [
                                               "· The Beam journal of social science and education",
                                               "· www.ijssers.org",
                                               "· https://www.academia.edu/93552586/The_Menace_of_Divorce_in_Nigeria",
-                                              "MY Appreciation also goes to Mrs Hussainat Abdulazeez Ajibola (Umu harith ) For Her Unquantifiable effort and support may Allah reward Her and keep feet upon goodness",
-                                              "Under the dedication before last but not list where I mentioned MRS Barokat",
                                               "[1] Sahih International English Trans Qur\u0027an 4:34",
                                               "[2] Sahih international English Trans Qur\u0027an 4:35",
                                               "[3] Mukhtasaar Ahkaam Tolaq by Abd Rabbi Saliheen, www.alukah .net.p.g 2",
